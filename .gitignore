@@ -1,0 +1,3 @@
+# signing keys never belong in git
+*.pk8
+*.pem
